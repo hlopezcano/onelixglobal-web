@@ -38,7 +38,7 @@
       botones: ['envios', 'productos', 'persona']
     },
     productos: {
-      texto: 'La tienda de Colombia está <strong>abierta con 25 productos</strong> útiles para el día a día (hogar, bienestar, tecnología, cocina, mascotas, belleza e infantil), con pago contra entrega en <a href="https://tienda.onelixglobal.com" target="_blank" rel="noopener">tienda.onelixglobal.com</a>.<br><br>Además tenemos <strong>23 guías digitales</strong> en PDF, de 5 a 32 páginas (sueño, ansiedad, espalda, cuello, hábitos, dinero, orden, crianza, duelo y más), que se descargan al momento desde cualquier país.',
+      texto: 'La tienda de Colombia está <strong>abierta con 25 productos</strong> útiles para el día a día (hogar, bienestar, tecnología, cocina, mascotas, belleza e infantil), con pago contra entrega en <a href="https://tienda.onelixglobal.com" target="_blank" rel="noopener">tienda.onelixglobal.com</a>.<br><br>Además tenemos <strong>26 guías digitales</strong> en PDF, de 5 a 32 páginas (sueño, ansiedad, espalda, cuello, hábitos, dinero, orden, crianza, duelo y más), que se descargan al momento desde cualquier país.',
       botones: ['aviso', 'envios', 'persona']
     },
     fuera: {
